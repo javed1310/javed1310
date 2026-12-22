@@ -40,14 +40,14 @@ Currently building automation and AI-adoption systems. Previously built a multi-
 
 ---
 
-### 📌 Featured Projects  
-- **[Baby Bloom](https://github.com/javed1310/Baby-bloom)** – RAG chatbot for pediatric health guidance using LangChain, FAISS, and CohereRerank, grounded strictly in 10 medical textbooks.
-- **[Resume](https://github.com/javed1310/Resume)** – My professional resume and portfolio highlights.
-- **[Resume Bullet Point Generator](https://github.com/javed1310/Resume_Bullet_Point_Generator)** – A tool to craft sharp, resume-ready bullet points.
-- **[Telecom Churn Analytics](https://github.com/javed1310/TelecomChurnAnalytics)** – An analysis project using ML to predict customer churn in telecom.
-- **[Healthcare Cost Predictor](https://github.com/javed1310/Healthcare_cost_predictor)** – ML model that estimates healthcare expenses.
-- **[Stock Volatility Analyzer](https://github.com/javed1310/Stock-Volatility-Analyzer)** – A Jupyter Notebook analyzing stock market volatility.
+### 📌 Featured Projects
 
+- **[UnDate – Agentic AI Matchmaking](https://github.com/javed1310/agent-dating)** – Agentic matchmaking platform featuring AI profile analysis, multi-turn simulated dates, and compatibility scoring.
+- **[Baby Bloom](https://github.com/javed1310/Baby-bloom)** – RAG chatbot for pediatric health guidance using LangChain, FAISS, and CohereRerank, grounded in 10 medical textbooks.
+- **[Brokai Lead Intelligence](https://github.com/javed1310/BROKAI-Assignment)** – AI-powered B2B lead generation system with multi-agent workflows, intent classification, behavioral scoring, and automated outreach.
+- **[Conversa AI](https://github.com/javed1310/conversa-ai-assessment)** – Conversational AI application featuring business-scoped retrieval, agent tools, conversation memory, and lead management workflows.
+- **[Digital Skeptic AI](https://github.com/javed1310/Darwix_AI-Hackathon)** – LLM-powered news and claim analysis tool designed to identify potential bias and encourage critical thinking.
+- **[PDFs Explorer](https://github.com/javed1310/PDFs-Explorer)** – Multi-document RAG application for searching and answering questions across uploaded PDFs.
 ---
 
 ### 🌐 Connect with Me  
